@@ -1,0 +1,7 @@
+---
+- name: "Setup Nextcloud"
+  hosts: "all"
+  gather_facts: false
+  roles:
+    - role: "role1"
+      tags: "role1"
